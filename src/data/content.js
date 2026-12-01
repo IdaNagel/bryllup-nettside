@@ -106,7 +106,7 @@ export const gifts = {
     { name: "Illums", url: "https://www.illumsbolighus.no/onskeliste/andre?id=86313ba5867631425cc56149b5" },
     { name: "Kitchn", url: "https://www.kitchn.no/onskeliste/290385/" },
     { name: "Ønsk", url: "https://onsk.no/lists/xdw-86r?sid=42gtviwydei92zk3" },
-    { paragraph: "Vi ønsker oss også bidrag til bryllupsreisen vår. Bidrag kan overføres til konto " },
+    { paragraph: "Vi ønsker oss også bidrag til bryllupsreisen vår. Bidrag kan overføres til konto 1233.17.73148" },
   ],
 };
 
