@@ -34,6 +34,7 @@ export const navLinks = [
   { to: "/info", label: "Nyttig info" },
 ];
 
+export const rsvp = {
   // URL fra Apps Script (Distribuer → Web-app). Den er ikke hemmelig – den er synlig i nettleseren uansett.
   scriptUrl: "https://script.google.com/macros/s/AKfycbxVBQIEML_Rlpn_G7nFxkbIZhfSNNrnXlaYRyibjCGpuWw6TWRiONBtlslTKhDiiyrm4A/exec",
   intro: "Fyll ut for deg selv, og eventuelt for den du kommer sammen med.",
@@ -44,6 +45,7 @@ export const navLinks = [
     noText: "Svaret er registrert. Så synd at det ikke passer – vi kommer til å savne dere!",
     changeText: "Vil du endre svaret ditt? Ta kontakt med Ida eller Jonas, så ordner vi det.",
   },
+};
 
 export const home = {
   introPhotos: [
