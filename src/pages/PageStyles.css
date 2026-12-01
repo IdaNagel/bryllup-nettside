@@ -129,19 +129,46 @@
   font-size: var(--fs-schedule-date);
 }
 
-.rsvp-page__form {
-  display: block;
-  width: 100%;
-  max-width: 680px;
-  height: 1400px;
-  margin: calc(48 * var(--u)) auto 0;
-  border: 0;
+.rsvp-page__title:focus {
+  outline: none;
 }
 
-.rsvp-page__placeholder {
-  margin-top: calc(48 * var(--u));
-  font-family: var(--font-feature);
-  font-size: var(--fs-feature);
+.rsvp-page__text {
+  max-width: 560px;
+  margin: 16px auto 0;
+  font-size: var(--fs-body);
+  line-height: 1.5;
+  letter-spacing: var(--tracking-body);
+}
+
+.rsvp-summary {
+  max-width: 400px;
+  margin: 32px auto;
+  padding: 20px 28px;
+  background-color: var(--color-card);
+  border-radius: var(--radius-card);
+}
+
+.rsvp-summary__row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 8px 0;
+}
+
+.rsvp-summary__row + .rsvp-summary__row {
+  border-top: 1px solid rgb(60 52 33 / 0.25);
+}
+
+.rsvp-summary__name {
+  font-family: var(--font-display);
+  font-size: calc(18 * var(--u));
+}
+
+.rsvp-contacts {
+  margin-top: 12px;
+  font-size: var(--fs-body);
+  line-height: 1.8;
 }
 
 @media (max-width: 760px) {

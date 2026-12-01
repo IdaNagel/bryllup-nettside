@@ -34,15 +34,16 @@ export const navLinks = [
   { to: "/info", label: "Nyttig info" },
 ];
 
-export const rsvp = {
-  navLabel: "Svar utbedes",
-  path: "/svar",
-  buttonLabel: "RSVP now",
-  deadline: "Svar utbedes innen 1. mars 2027",
-  // Lim inn embed-lenken fra Google Skjema her når den er klar
-  // (Send → <> → kopier src="..."). Tom = viser "kommer snart".
-  formUrl: "",
-};
+  // URL fra Apps Script (Distribuer → Web-app). Den er ikke hemmelig – den er synlig i nettleseren uansett.
+  scriptUrl: "https://script.google.com/macros/s/AKfycbxVBQIEML_Rlpn_G7nFxkbIZhfSNNrnXlaYRyibjCGpuWw6TWRiONBtlslTKhDiiyrm4A/exec",
+  intro: "Fyll ut for deg selv, og eventuelt for den du kommer sammen med.",
+  confirmation: {
+    yesTitle: "Tusen takk!",
+    yesText: "Svaret er registrert. Vi gleder oss til å feire sammen 19. juni!",
+    noTitle: "Takk for beskjed",
+    noText: "Svaret er registrert. Så synd at det ikke passer – vi kommer til å savne dere!",
+    changeText: "Vil du endre svaret ditt? Ta kontakt med Ida eller Jonas, så ordner vi det.",
+  },
 
 export const home = {
   introPhotos: [
@@ -100,10 +101,10 @@ export const gifts = {
   background: giftsBackground,
   linkLabel: "Lenke",
   lists: [
-    { name: "Illums", url: "#" },
-    { name: "Ønsk", url: "#" },
-    { name: "Kitchn", url: "#" },
-    { name: "Blabla", url: "#" },
+    { name: "Illums", url: "https://www.illumsbolighus.no/onskeliste/andre?id=86313ba5867631425cc56149b5" },
+    { name: "Kitchn", url: "https://www.kitchn.no/onskeliste/290385/" },
+    { name: "Ønsk", url: "https://onsk.no/lists/xdw-86r?sid=42gtviwydei92zk3" },
+    { paragraph: "Vi ønsker oss også bidrag til bryllupsreisen vår. Bidrag kan overføres til konto " },
   ],
 };
 
