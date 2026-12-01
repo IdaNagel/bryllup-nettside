@@ -36,7 +36,7 @@ export const navLinks = [
 
 export const rsvp = {
   path: "/svar",
-  navLabel: "RSVP",
+  navLabel: "Gi beskjed om du kommer",
   deadline: "Svarfrist: 1. mars 2027",
   // URL fra Apps Script (Distribuer → Web-app). Den er ikke hemmelig – den er synlig i nettleseren uansett.
   scriptUrl: "https://script.google.com/macros/s/AKfycbxVBQIEML_Rlpn_G7nFxkbIZhfSNNrnXlaYRyibjCGpuWw6TWRiONBtlslTKhDiiyrm4A/exec",
