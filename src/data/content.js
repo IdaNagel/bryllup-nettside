@@ -77,7 +77,7 @@ export const home = {
       {
         time: "13:30",
         title: "Vielse",
-        text: "Seremonien starter presis klokken 13:30 og det vil ikke være mulig å snike seg inn",
+        text: "Seremonien starter presis klokken 13.30 og det vil dessverre ikke bli mulig å komme inn der vielsen holdes hvis du er sen",
       },
       {
         time: "17:00",
@@ -87,7 +87,7 @@ export const home = {
       {
         time: "22:00",
         title: "Dans og fest",
-        text: "Middagen avslutte etter kakebord før det ryddes plass til dansegulv, musikk og fest",
+        text: "Middagen avsluttes etter kakebord. Deretter ryddes det plass til dansegulv, musikk og fest",
       },
     ],
   },
