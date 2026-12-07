@@ -137,7 +137,7 @@ export const info = {
     {
       title: "Alkoholservering",
       paragraphs: [
-        "Vi kommer til å åpne baren allerede etter vielsen slik at man kan kjøpe alkohol selv. All drikke til maten er inkludert (øl, vin og brus). Etter middag vil det også være noe øl tilgjengelig på vår regning, men ellers er baren åpen for vin og cocktails.",
+        "Vi kommer til å åpne baren allerede etter vielsen slik at man kan kjøpe alkohol selv. All drikke til maten er dekket av oss (øl, vin og brus). Etter middag vil det også være noe øl tilgjengelig på vår regning, men ellers er baren åpen for vin og cocktails.",
       ],
     },
     {
